@@ -1,7 +1,7 @@
 from google import genai
 
 # IMPORTANT: Replace with your actual API key
-API_KEY = "AIzaSyBNZbCyFwHPm0hI1kItxp6hJV3o_AN4FTM"
+API_KEY = ""
 
 # Initialize the client
 client = genai.Client(api_key=API_KEY)
